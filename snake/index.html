@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/ruelsinha/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="512x512" href="/ruelsinha/favicon.png" />
+    <link rel="apple-touch-icon" href="/ruelsinha/apple-touch-icon.png" />
+    <link rel="manifest" href="/ruelsinha/manifest.json" />
+    <link rel="canonical" href="https://ruelsinha.com/snake/" />
+
+    <title>Multiplayer Snake | Ruel Sinha</title>
+    <meta name="description" content="A two-player snake game by Ruel Sinha, written in C++ and compiled to WebAssembly." />
+    <meta name="author" content="Ruel Sinha" />
+    <meta name="theme-color" content="#0ea5e9" />
+
+    <meta property="og:title" content="Multiplayer Snake | Ruel Sinha" />
+    <meta property="og:description" content="A two-player snake game by Ruel Sinha, written in C++ and compiled to WebAssembly." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://ruelsinha.com/snake/" />
+    <meta property="og:image" content="https://ruelsinha.com/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <script>
+      // Set the theme before the page paints. App.jsx keeps it in sync afterwards.
+      {
+        const theme = localStorage.getItem('theme') ?? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.classList.toggle('dark', theme === 'dark');
+      }
+    </script>
+    <script type="module" crossorigin src="/ruelsinha/assets/snake-CAiUeodm.js"></script>
+    <link rel="modulepreload" crossorigin href="/ruelsinha/assets/Page-BT0y3W0Y.js">
+    <link rel="stylesheet" crossorigin href="/ruelsinha/assets/Page-x-Bbp4i_.css">
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <p style="margin: 2rem; font-family: sans-serif">Multiplayer Snake is a game written in C++ and compiled to WebAssembly, so it needs JavaScript to run. The rest of the site is at <a href="/ruelsinha/">ruelsinha.com</a>.</p>
+    </noscript>
+  </body>
+</html>
